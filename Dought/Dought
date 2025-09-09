@@ -1,0 +1,101 @@
+How we can increase the througput of the application ?
+How to config kafka by java code ?
+What is dead letter topic?
+What is schema evolution ?
+What DLT hoe to reslove it ?
+What is schema evolution ?
+What is schema registry ?
+What is Avro schema;
+What is heartBeatProblem in kafka ? 
+If we can communicate with 2 or more micro services by using rest template and why we need to register with eureka server? 
+How to create multiple instance of microService in Eureka server?
+What is exchange method ?
+What is use of @refreshscope and refreshAcutator ?
+Why we use the actuator in microservice ?
+
+
+
+
+
+
+{
+  "adminID": 1,
+  "aid": "9KuuRDc/BSYgpQ==",
+  "time": "2025-08-27T15:25:26.51278527"
+}
+
+
+{
+  "busId": 1,
+  "busName": "Trimurti",
+  "driverName": "Pawan",
+  "busType": "AC",
+  "routeFrom": "New Delhi",
+  "routeTo": "Agra",
+  "busJourneyDate": "2025-08-27",
+  "arrivalTime": {
+    "hour": 10,
+    "minute": 20,
+    "second": 30,
+    "nano": 40
+  },
+  "departureTime": {
+    "hour": 10,
+    "minute": 25,
+    "second": 30,
+    "nano": 40
+  },
+  "seats": 50,
+  "availableSeats": 30,
+  "fare": 800,
+  "route": {
+    "routeID": 1,
+    "routeFrom": "Delhi",
+    "routeTo": "Agra",
+    "distance": 500
+  }
+}
+
+@GetMapping("/details")
+@CircuitBreaker(name = "displayCircuit",fallbackMethod = "displayShoppingDetailsFallback")
+//@Retry(name = "displayCircuit")
+public String displayShoppingDetails() throws Exception {
+            System.out.println("asdjasdajsdjas");
+            if(Math.random() > 0.5){
+                throw new RuntimeException("Fall back metod nnot runnin.................");
+            }
+            return "circuit breaer spe";
+}
+
+
+
+
+Good morning, my self Shubham kumar. I have over 4 years of professional experience as a Java Developer in Bonami software. Here i am working as java developer.
+I have strong expertise in Core concepts such as OOP, exception handling, collections framework which I have applied in building performance-driven backend systems. On the framework side, I am proficient in Spring Boot,Spring DataJPA and Restful web service.//  and I also have hands-on exposure to OAuth 2.x for secure authentication and authorization.
+i have worked with databases like MySQL, Oracle and also integrated Redis for caching in performance-heavy modules. Additionally, I am familiar with Apache Kafka for building event-driven microservices architectures.
+
+Through out my carrier i have worked on 3 to 4 project which are 
+1
+2
+3
+4
+ my latest project was dfx
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ https://github.com/safa-yesilyurt/spring-boot-microservices
+ 
+ 
+ 726054857163-vi7t5hrcncf7n6mkku5dld6fh8ss62ni.apps.googleusercontent.com
+ 
+ 
+ 
+ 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
